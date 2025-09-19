@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <!-- Local CSS -->
+    <link rel="stylesheet" href="./build/style.css">
+
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Swiper/8.4.7/swiper-bundle.min.css">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+
+    <!-- CDN - FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+
+<body>
+    <!-- Header Section -->
+    <header>
+        <div class="container">
+            <nav class="navbar navbar-expand-lg navbar-light">
+                <a class="d-inline-flex " href="./index.html">
+                    <img src="./assets/images/dacode-logo.png" alt="DaCode Logo" class="img-fluid object-fit-cover">
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto align-items-center">
+                        <li class="nav-item">
+                            <a class="nav-link" aria-current="page" href="./index.html">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" href="./service.html">Services</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="./case.html">Case</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="./team.html">DaCode Specialists</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="./blog.html">Blog</a>
+                        </li>
+                        <li class="nav-item ms-3">
+                            <a class="btn btn-secondary" href="#offcanvasRight" role="button" data-bs-toggle="offcanvas"
+                                aria-controls="offcanvasRight">Request a quote</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Offcanvas - data-bs-scroll="true" - allows scrolling when offcanvas is opened. by default it prevent scrolling -->
+                <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasRight"
+                    aria-labelledby="offcanvasRightLabel" data-bs-scroll="false">
+                    <div class="offcanvas-header">
+                        <h5 class="offcanvas-title fw-bold" id="offcanvasRightLabel">Get a Quote - OffCanvas</h5>
+                        <button class="btn-close text-reset" type="button" data-bs-dismiss="offcanvas"
+                            aria-label="Close"></button>
+                    </div>
+                    <div class="offcanvas-body">
+                        <p>
+                            At DaCode, we specialize in creating tailored digital solutions to help businesses grow.
+                            Whether you need a new website, app development, or custom software, our team of experts
+                            is here to provide you with a personalized quote that fits your needs.
+                            Simply share your email address below and we'll get in touch with the best solution for you.
+                        </p>
+
+                        <!-- Form -->
+                        <form>
+                            <div class="mb-3">
+                                <label for="emailInput" class="form-label">Email address</label>
+                                <input type="email" class="form-control" id="emailInput" placeholder="name@example.com"
+                                    required>
+                            </div>
+                            <button type="submit" class="btn btn-primary w-100">Submit</button>
+                        </form>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- Banner -->
+        <section class="section banner-section">
+            <div class="container">
+                <div class="wrapper">
+                    <div class="section-head">
+                        <h2 class="section-title">What we can offer your SaaS Business</h2>
+                        <p class="section-description w-75 mx-auto">We have chosen to only collaborate and work with
+                            SaaS
+                            businesses,
+                            this is because our expertise lies and we know that we can provide the most value to our
+                            clients. Our team has worked with Nordic, European and American tech unicorns.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Our Service -->
+        <div class="bg-white">
+            <section class="section service-section mx-auto">
+                <div class="container">
+                    <div class="section-head">
+                        <h2 class="section-title">Our Services</h2>
+                        <p class="section-description">
+                            Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod
+                            tempor invidunt ut labore et.
+                        </p>
+                    </div>
+
+                    <div class="section-body">
+                        <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-4">
+
+                            <div class="col-12 col-md-6 col-lg-4 mx-auto">
+                                <!-- Card -->
+                                <div class="h-100 p-3 p-md-4 shadow-lg bg-white card-top-border">
+                                    <!-- Section Head -->
+                                    <div class="mt-2 mt-sm-3 mt-md-5">
+                                        <img src="./assets/images/wordpress-website.png" alt="Wordpress website"
+                                            class="img-fluid">
+                                    </div>
+
+                                    <!-- Section Body -->
+                                    <div class="d-flex flex-column mt-2 mt-sm-3 mt-md-5 mb-2 mb-sm-3">
+                                        <h2 class="fw-semibold fs-4">WordPress Site</h2>
+                                        <p class="text-muted">This is a longer card with supporting text below as a
+                                            natural
+                                            lead-in to additional content. This content is a little bit longer.</p>
+                                        <a href="#" class="card-redirect mt-auto mb-0">Read More <i
+                                                class="fa-solid fa-arrow-right-long"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="col-12 col-md-6 col-lg-4 mx-auto">
+                                <!-- Card -->
+                                <div class="h-100 p-3 p-md-4 shadow-lg bg-white card-top-border">
+                                    <!-- Section Head -->
+                                    <div class="mt-2 mt-sm-3 mt-md-5">
+                                        <img src="./assets/images/wordpress-plugin.png" alt="Wordpress plugin"
+                                            class="img-fluid">
+                                    </div>
+
+                                    <!-- Section Body -->
+                                    <div class="d-flex flex-column mt-2 mt-sm-3 mt-md-5 mb-2 mb-sm-3">
+                                        <h2 class="fw-semibold fs-4">WordPress Plugin</h2>
+                                        <p class="text-muted">This is a longer card with supporting text below as a
+                                            natural
+                                            lead-in to additional content. This content is a little bit longer.</p>
+                                        <a href="#" class="card-redirect mt-auto mb-0">Read More <i
+                                                class="fa-solid fa-arrow-right-long"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-6 col-lg-4 mx-auto">
+                                <!-- Card -->
+                                <div class="h-100 p-3 p-md-4 shadow-lg bg-white card-top-border">
+                                    <!-- Section Head -->
+                                    <div class="mt-2 mt-sm-3 mt-md-5">
+                                        <img src="./assets/images/website-redesign.png" alt="website redesign"
+                                            class="img-fluid">
+                                    </div>
+
+                                    <!-- Section Body -->
+                                    <div class="d-flex flex-column mt-2 mt-sm-3 mt-md-5 mb-2 mb-sm-3">
+                                        <h2 class="fw-semibold fs-4">Website Redesign</h2>
+                                        <p class="text-muted">This is a longer card with supporting text below as a
+                                            natural
+                                            lead-in to additional content. This content is a little bit longer.</p>
+                                        <a href="#" class="card-redirect mt-auto mb-0">Read More <i
+                                                class="fa-solid fa-arrow-right-long"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-6 col-lg-4 mx-auto">
+                                <!-- Card -->
+                                <div class="h-100 p-3 p-md-4 shadow-lg bg-white card-top-border">
+                                    <!-- Section Head -->
+                                    <div class="mt-2 mt-sm-3 mt-md-5">
+                                        <img src="./assets/images/wordpress-site-optimization.png"
+                                            alt="wordpress site optimization" class="img-fluid">
+                                    </div>
+
+                                    <!-- Section Body -->
+                                    <div class="d-flex flex-column mt-2 mt-sm-3 mt-md-5 mb-2 mb-sm-3">
+                                        <h2 class="fw-semibold fs-4">Wordpress Site Ootimization</h2>
+                                        <p class="text-muted">This is a longer card with supporting text below as a
+                                            natural
+                                            lead-in to additional content. This content is a little bit longer.</p>
+                                        <a href="#" class="card-redirect mt-auto mb-0">Read More <i
+                                                class="fa-solid fa-arrow-right-long"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-6 col-lg-4 mx-auto">
+                                <!-- Card -->
+                                <div class="h-100 p-3 p-md-4 shadow-lg bg-white card-top-border">
+                                    <!-- Section Head -->
+                                    <div class="mt-2 mt-sm-3 mt-md-5">
+                                        <img src="./assets/images/seo.png" alt="SEO" class="img-fluid">
+                                    </div>
+
+                                    <!-- Section Body -->
+                                    <div class="d-flex flex-column mt-2 mt-sm-3 mt-md-5 mb-2 mb-sm-3">
+                                        <h2 class="fw-semibold fs-4">Search Engine Optimization</h2>
+                                        <p class="text-muted">This is a longer card with supporting text below as a
+                                            natural
+                                            lead-in to additional content. This content is a little bit longer.</p>
+                                        <a href="#" class="card-redirect mt-auto mb-0">Read More <i
+                                                class="fa-solid fa-arrow-right-long"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-12 col-md-6 col-lg-4 mx-auto">
+                                <!-- Card -->
+                                <div class="h-100 p-3 p-md-4 shadow-lg bg-white card-top-border">
+                                    <!-- Section Head -->
+                                    <div class="mt-2 mt-sm-3 mt-md-5">
+                                        <img src="./assets/images/cross-platform.png" alt="cross platform app"
+                                            class="img-fluid">
+                                    </div>
+
+                                    <!-- Section Body -->
+                                    <div class="d-flex flex-column mt-2 mt-sm-3 mt-md-5 mb-2 mb-sm-3">
+                                        <h2 class="fw-semibold fs-4">Cross Platform Mobile App</h2>
+                                        <p class="text-muted">This is a longer card with supporting text below as a
+                                            natural
+                                            lead-in to additional content. This content is a little bit longer.</p>
+                                        <a href="#" class="card-redirect mt-auto mb-0">Read More <i
+                                                class="fa-solid fa-arrow-right-long"></i></a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Service Background Element -->
+                    <!-- <div class="bg-element-wrapper">
+                    <img src="/assets/images/full-design-element.png" alt="Background Design Element"
+                        class="bg-element">
+                </div> -->
+                </div>
+            </section>
+        </div>
+
+        <!-- Banner -->
+        <section class="section banner-section">
+            <div class="container">
+                <div class="wrapper">
+                    <div class="section-head">
+                        <h2 class="section-title">Interested to work with us ?</h2>
+                        <p class="section-description">Send a line here get and update daily</p>
+                    </div>
+
+                    <div class="section-body text-center">
+                        <a class="btn btn-dark" href="#" role="button">DaCode@example.com</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Blog Section -->
+        <section class="section blog-section position-relative">
+            <div class="container">
+                <div class="d-flex flex-column flex-lg-row gap-4 gap-lg-5">
+
+                    <div class="section-head col-lg-6">
+                        <h2 class="section-title text-center text-lg-start">Establishing online presence</h2>
+                        <p class="section-description text-center text-lg-start fs-6">
+                            Every SaaS website, regardless of niche, must do one thing brilliantly, which is converting
+                            visitors into users. At first glance, the site should encourage and guide visitors in a
+                            smooth way towards call-to-actions.
+                        </p>
+                        <p class="section-description text-center text-lg-start fs-6">
+                            This goes hand in hand with a responsive design, meaning it needs to be apt for different
+                            devices.
+                        </p>
+                        <p class="section-description text-center text-lg-start fs-6">
+                            We use a data-driven approach to measure user response when developing the site. This method
+                            usually makes the site quicker to launch, is more cost-effective and more successful in the
+                            long run.
+                        </p>
+                        <p class="section-description text-center text-lg-start fs-6">
+                            The pages need to be search engine optimized (SEO) because it lays the foundation for the
+                            technical quality, which in turn determines how high it will rank among search results. We
+                            also make sure that your website is indexed properly.
+                        </p>
+                        <p class="section-description text-center text-lg-start fs-6">
+                            We audit your audience and get to know your target market to be able to speak to them
+                            through the website in the best possible way. By finding out their consumer behavior we can
+                            refine the website approach.
+                        </p>
+
+                    </div>
+
+                    <div class="section-body col-lg-6 justify-content-center">
+                        <p class="primary-color text-center text-lg-start fs-2 fw-bold">Schedule a free session</p>
+                        <div class=" d-flex flex-column">
+                            <img src="./assets/images/schedule.png" alt="Schedule Meeting" class="img-fluid">
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="position-absolute start-0 translate-middle d-none d-lg-flex h-50">
+                    <img src="./assets/images/full-design-element.png" alt="Background Design Element"
+                        class="img-fluid">
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+
+
+    <!-- Footer -->
+    <footer class="section footer-section">
+        <div class="container">
+            <div class="py-4">
+                <div class="row gy-4">
+                    <!-- Company Detail -->
+                    <div class="col-12 col-md-4">
+                        <a class="d-inline-flex mb-4" href="#">
+                            <img src="./assets/images/dacode-logo.png" alt="DaCode Logo"
+                                class="img-fluid object-fit-cover">
+                        </a>
+
+                        <p class="footer-description">
+                            Far far away, behind the word mountains, far from the countries Vokalia and Consonantia
+                        </p>
+                    </div>
+
+                    <!-- Company Links -->
+                    <div class="col-12 col-md-8">
+                        <div class="row row-cols-2 row-cols-md-4 gy-4">
+                            <div class="col-6 col-md-3">
+                                <h3 class="fs-5 fs-sm-4 fw-semibold mb-3">
+                                    Work
+                                </h3>
+                                <ul class="list-unstyled">
+                                    <li class="mb-2">
+                                        <a href="#" class="text-muted text-decoration-none">Blog</a>
+                                    </li>
+                                    <li class="mb-2">
+                                        <a href="#" class="text-muted text-decoration-none">How We Work</a>
+                                    </li>
+                                    <li class="mb-2">
+                                        <a href="#" class="text-muted text-decoration-none">Testimonials</a>
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div class="col-6 col-md-3">
+                                <h3 class="fs-5 fs-sm-4 fw-semibold mb-3">Services</h3>
+                                <ul class="list-unstyled">
+                                    <li class="mb-2">
+                                        <a href="#" class="text-muted text-decoration-none">Marketing Strategy</a>
+                                    </li>
+                                    <li class="mb-2">
+                                        <a href="#" class="text-muted text-decoration-none">Website Optimization</a>
+                                    </li>
+                                    <li class="mb-2">
+                                        <a href="#" class="text-muted text-decoration-none">Email Marketing</a>
+                                    </li>
+                                </ul>
+                            </div>
+
+
+                            <div class="col-6 col-md-3">
+                                <h3 class="fs-5 fs-sm-4 fw-semibold mb-3">Business Solution</h3>
+                                <ul class="list-unstyled">
+                                    <li class="mb-2">
+                                        <a href="#" class="text-muted text-decoration-none">Partnership</a>
+                                    </li>
+                                    <li class="mb-2">
+                                        <a href="#" class="text-muted text-decoration-none">About Project</a>
+                                    </li>
+                                    <li class="mb-2">
+                                        <a href="#" class="text-muted text-decoration-none">Corporate</a>
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div class="col-6 col-md-3">
+                                <div class="dropdown">
+                                    <h3 class="fs-5 fs-sm-4 fw-semibold dropdown-toggle mb-3" role="button"
+                                        data-bs-toggle="dropdown" aria-expanded="false">
+                                        Language
+                                    </h3>
+                                    <ul class="dropdown-menu">
+                                        <li class=" cursor-pointer"><a class="dropdown-item">English</a></li>
+                                        <li class=" cursor-pointer"><a class="dropdown-item">Hindi</a></li>
+                                        <li class=" cursor-pointer"><a class="dropdown-item">Gujarati</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <hr>
+
+                <div class="row gy-4">
+                    <div class="col-12 d-flex justify-content-between">
+                        <p class="footer-description">
+                            © DaCode. 2020
+                        </p>
+                        <ul class="d-flex gap-2 list-unstyled">
+                            <li><a class="fw-bold text-black text-decoration-none p-2" href="#">FB</a></li>
+                            <li><a class="fw-bold text-black text-decoration-none p-2" href="#">TW</a></li>
+                            <li><a class="fw-bold text-black text-decoration-none p-2" href="#">IG</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Local JS -->
+    <script src="./js/script.js"></script>
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <!-- Swiper JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/8.4.7/swiper-bundle.min.js"></script>
+</body>
+
+</html>

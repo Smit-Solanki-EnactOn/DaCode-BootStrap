@@ -1,0 +1,1463 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DaCode - Web Agency</title>
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <!-- Local CSS -->
+    <link rel="stylesheet" href="./build/style.css">
+
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Swiper/8.4.7/swiper-bundle.min.css">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+
+    <!-- CDN - FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+
+<body>
+    <!-- Header Section -->
+    <header>
+        <div class="container">
+            <nav class="navbar navbar-expand-lg navbar-light">
+                <a class="d-inline-flex " href="./index.html">
+                    <img src="./assets/images/dacode-logo.png" alt="DaCode Logo" class="img-fluid object-fit-cover">
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav ms-auto align-items-center">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="#">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Services</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Case</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">DaCode Specialists</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Blog</a>
+                        </li>
+                        <li class="nav-item ms-3">
+                            <a class="btn btn-secondary" href="#offcanvasRight" role="button" data-bs-toggle="offcanvas"
+                                aria-controls="offcanvasRight">Request a quote</a>
+
+
+                        </li>
+                    </ul>
+                </div>
+
+            </nav>
+            <!-- Offcanvas - data-bs-scroll="true" - allows scrolling when offcanvas is opened. by default it prevent scrolling -->
+            <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvasRight" aria-labelledby="offcanvasRightLabel"
+                data-bs-scroll="false">
+                <div class="offcanvas-header">
+                    <h5 class="offcanvas-title fw-bold" id="offcanvasRightLabel">Get a Quote - OffCanvas</h5>
+                    <button class="btn-close text-reset" type="button" data-bs-dismiss="offcanvas"
+                        aria-label="Close"></button>
+                </div>
+                <div class="offcanvas-body">
+                    <p>
+                        At DaCode, we specialize in creating tailored digital solutions to help businesses grow.
+                        Whether you need a new website, app development, or custom software, our team of experts
+                        is here to provide you with a personalized quote that fits your needs.
+                        Simply share your email address below and we’ll get in touch with the best solution for you.
+                    </p>
+
+                    <!-- Form -->
+                    <form>
+                        <div class="mb-3">
+                            <label for="emailInput" class="form-label">Email address</label>
+                            <input type="email" class="form-control" id="emailInput" placeholder="name@example.com"
+                                required>
+                        </div>
+                        <button type="submit" class="btn btn-primary w-100">Submit</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="position-relative hero-section">
+            <div class="container">
+                <div class="row row-cols-1 row-cols-sm-1 row-cols-md-2 g-4 align-items-center">
+                    <div class="col">
+                        <div class="d-flex flex-column justify-content-center align-items-center align-items-md-start">
+                            <h1 class="fw-bold display-5 text-center text-md-start mb-4">We help you create
+                                your <span class="primary-color">website</span>
+                            </h1>
+                            <p class="fs-6 text-center text-md-start mb-5">Lorem ipsum dolor sit amet, consectetur
+                                adipiscing
+                                elit. At ut
+                                turpis adipiscing tempus,
+                                magna elit nunc iaculis sit. Libero velit quis leo non. At donec egestas cras in
+                                libero
+                                pellentesque. Donec amet phasellus</p>
+                            <div class="d-flex gap-3">
+                                <a href="#" type="button" class="btn btn-primary" data-bs-toggle="modal"
+                                    data-bs-target="#normalModal">Get Started</a>
+                                <a href="#" type="button" class="btn btn-outline" data-bs-toggle="modal"
+                                    data-bs-target="#staticModal">Contact Us</a>
+                            </div>
+
+                            <!-- Normal Modal -->
+                            <div class="modal fade" id="normalModal" tabindex="-1" aria-labelledby="normalModalLabel"
+                                aria-hidden="true">
+                                <div class="modal-dialog modal-dialog-centered">
+                                    <div class="modal-content">
+                                        <div class="modal-header">
+                                            <h5 class="modal-title fw-bold" id="normalModalLabel">Get Started - Normal
+                                                Modal
+                                            </h5>
+                                            <button class="btn-close" type="button" data-bs-dismiss="modal"
+                                                aria-label="Close" data-bs-toggle="tooltip" data-bs-placement="top"
+                                                title="Close" data-bs-custom-class="my-custom-tooltip"></button>
+                                        </div>
+                                        <div class="modal-body">
+                                            <p class="modal-description">
+                                                Ready to kickstart your project with DaCode? Our team will guide you
+                                                through every step —
+                                                from design and development to launch and ongoing support.
+                                                Click <strong>YES</strong> to let us know you’re interested, and we’ll
+                                                reach out with the next steps.
+                                            </p>
+
+                                        </div>
+                                        <div class="modal-footer">
+                                            <button class="btn btn-secondary" type="button" data-bs-dismiss="modal">Not
+                                                Now</button>
+                                            <button class="btn btn-primary" type="button">Yes</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Static Modal -->
+                            <div class="modal fade" id="staticModal" data-bs-backdrop="static" data-bs-keyboard="false"
+                                tabindex="-1" aria-labelledby="staticModalLabel" aria-hidden="true">
+                                <div class="modal-dialog modal-dialog-centered">
+                                    <div class="modal-content">
+                                        <div class="modal-header">
+                                            <h5 class="modal-title fw-bold" id="staticModalLabel">Contact Us - Static
+                                                Modal</h5>
+                                            <button class="btn-close" type="button" data-bs-dismiss="modal"
+                                                aria-label="Close" data-bs-toggle="tooltip" data-bs-placement="top"
+                                                title="Close"></button>
+                                        </div>
+                                        <div class="modal-body">
+                                            <p class="modal-description">
+                                                Have a question or need more details about our services?
+                                                Fill out our contact form and one of our specialists will respond within
+                                                24 hours.
+                                                We’re here to help you find the right solution for your business needs.
+                                            </p>
+
+                                        </div>
+                                        <div class="modal-footer">
+                                            <button class="btn btn-secondary" type="button"
+                                                data-bs-dismiss="modal">Close</button>
+                                            <button class="btn btn-primary" type="button" id="liveToastBtn">Send
+                                                Message</button>
+
+                                            <div class="position-fixed bottom-0 end-0 p-3" style="z-index: 11">
+                                                <div id="liveToast" class="toast hide" role="alert"
+                                                    aria-live="assertive" aria-atomic="true">
+                                                    <div class="toast-header">
+                                                        <strong class="me-auto text-success">Message Sent ✅</strong>
+                                                        <small>Just now</small>
+                                                        <button type="button" class="btn-close" data-bs-dismiss="toast"
+                                                            aria-label="Close"></button>
+                                                    </div>
+                                                    <div class="toast-body">
+                                                        Thank you for reaching out! Our team will get back to you within
+                                                        24 hours.
+                                                    </div>
+                                                </div>
+                                            </div>
+
+
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="col">
+                        <img src="./assets/images/hero-image.png" alt="Hero Image" class="img-fluid">
+                    </div>
+                </div>
+
+
+                <!-- Hero Background Element -->
+                <div class="position-absolute bottom-0 start-0 z-index-n1 d-none d-lg-flex">
+                    <img src="./assets/images/design-element-2.png" alt="Background Design Element" class="img-fluid">
+                </div>
+            </div>
+        </section>
+
+        <!-- Our Service -->
+        <section class="section service-section">
+            <div class="container">
+                <div class="section-head">
+                    <h2 class="section-title">Our Services</h2>
+                    <p class="section-description">
+                        Lorem ipsum dolor sit amet, consetetur sadipscing elitr, sed diam nonumy eirmod
+                        tempor invidunt ut labore et.
+                    </p>
+                </div>
+
+                <div class="section-body">
+                    <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+
+                        <div class="col-12 col-md-6 col-lg-4 mx-auto">
+                            <!-- Card -->
+                            <div class="h-100 p-3 p-md-4 shadow-lg bg-white card-top-border">
+                                <!-- Section Head -->
+                                <div class="mt-2 mt-sm-3 mt-md-5">
+                                    <img src="./assets/images/wordpress-website.png" alt="Wordpress website"
+                                        class="img-fluid">
+                                </div>
+
+                                <!-- Section Body -->
+                                <div class="d-flex flex-column mt-2 mt-sm-3 mt-md-5 mb-2 mb-sm-3">
+                                    <h2 class="fw-semibold fs-5 fs-md-4">WordPress Site</h2>
+                                    <p class="text-muted">This is a longer card with supporting text below as a
+                                        natural
+                                        lead-in to additional content. This content is a little bit longer.</p>
+
+                                    <a href="#" class="card-redirect mt-auto mb-0" role="button">Read More <i
+                                            class="fa-solid fa-arrow-right-long"></i></a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-12 col-md-6 col-lg-4 mx-auto">
+                            <!-- Card -->
+                            <div class="h-100 p-3 p-md-4 shadow-lg bg-white card-top-border">
+                                <!-- Section Head -->
+                                <div class="mt-2 mt-sm-3 mt-md-5">
+                                    <img src="./assets/images/wordpress-plugin.png" alt="Wordpress plugin"
+                                        class="img-fluid">
+                                </div>
+
+                                <!-- Section Body -->
+                                <div class="d-flex flex-column mt-2 mt-sm-3 mt-md-5 mb-2 mb-sm-3">
+                                    <h3 class="fw-semibold fs-5 fs-md--4">WordPress Plugin</h3>
+                                    <p class="text-muted">This is a longer card with supporting text below as a
+                                        natural
+                                        lead-in to additional content. This content is a little bit longer.</p>
+                                    <a href="#" class="card-redirect mt-auto mb-0">Read More <i
+                                            class="fa-solid fa-arrow-right-long"></i></a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-12 col-md-6 col-lg-4 mx-auto">
+                            <!-- Card -->
+                            <div class="h-100 p-3 p-md-4 shadow-lg bg-white card-top-border">
+                                <!-- Section Head -->
+                                <div class="mt-2 mt-sm-3 mt-md-5">
+                                    <img src="./assets/images/website-redesign.png" alt="website redesign"
+                                        class="img-fluid">
+                                </div>
+
+                                <!-- Section Body -->
+                                <div class="d-flex flex-column mt-2 mt-sm-3 mt-md-5 mb-2 mb-sm-3">
+                                    <h3 class="fw-semibold fs-5 fs-md--4">Website Redesign</h3>
+                                    <p class="text-muted">This is a longer card with supporting text below as a
+                                        natural
+                                        lead-in to additional content. This content is a little bit longer.</p>
+                                    <a href="#" class="card-redirect mt-auto mb-0">Read More <i
+                                            class="fa-solid fa-arrow-right-long"></i></a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-12 col-md-6 col-lg-4 mx-auto">
+                            <!-- Card -->
+                            <div class="h-100 p-3 p-md-4 shadow-lg bg-white card-top-border">
+                                <!-- Section Head -->
+                                <div class="mt-2 mt-sm-3 mt-md-5">
+                                    <img src="./assets/images/wordpress-site-optimization.png"
+                                        alt="wordpress site optimization" class="img-fluid">
+                                </div>
+
+                                <!-- Section Body -->
+                                <div class="d-flex flex-column mt-2 mt-sm-3 mt-md-5 mb-2 mb-sm-3">
+                                    <h3 class="fw-semibold fs-5 fs-md--4">Wordpress Site Ootimization</h3>
+                                    <p class="text-muted">This is a longer card with supporting text below as a
+                                        natural
+                                        lead-in to additional content. This content is a little bit longer.</p>
+                                    <a href="#" class="card-redirect mt-auto mb-0">Read More <i
+                                            class="fa-solid fa-arrow-right-long"></i></a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-12 col-md-6 col-lg-4 mx-auto">
+                            <!-- Card -->
+                            <div class="h-100 p-3 p-md-4 shadow-lg bg-white card-top-border">
+                                <!-- Section Head -->
+                                <div class="mt-2 mt-sm-3 mt-md-5">
+                                    <img src="./assets/images/seo.png" alt="SEO" class="img-fluid">
+                                </div>
+
+                                <!-- Section Body -->
+                                <div class="d-flex flex-column mt-2 mt-sm-3 mt-md-5 mb-2 mb-sm-3">
+                                    <h3 class="fw-semibold fs-5 fs-md--4">Search Engine Optimization</h3>
+                                    <p class="text-muted">This is a longer card with supporting text below as a
+                                        natural
+                                        lead-in to additional content. This content is a little bit longer.</p>
+                                    <a href="#" class="card-redirect mt-auto mb-0">Read More <i
+                                            class="fa-solid fa-arrow-right-long"></i></a>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-12 col-md-6 col-lg-4 mx-auto">
+                            <!-- Card -->
+                            <div class="h-100 p-3 p-md-4 shadow-lg bg-white card-top-border">
+                                <!-- Section Head -->
+                                <div class="mt-2 mt-sm-3 mt-md-5">
+                                    <img src="./assets/images/cross-platform.png" alt="cross platform app"
+                                        class="img-fluid">
+                                </div>
+
+                                <!-- Section Body -->
+                                <div class="d-flex flex-column mt-2 mt-sm-3 mt-md-5 mb-2 mb-sm-3">
+                                    <h3 class="fw-semibold fs-5 fs-md--4">Cross Platform Mobile App</h3>
+                                    <p class="text-muted">This is a longer card with supporting text below as a
+                                        natural
+                                        lead-in to additional content. This content is a little bit longer.</p>
+                                    <a href="#" class="card-redirect mt-auto mb-0">Read More <i
+                                            class="fa-solid fa-arrow-right-long"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Service Background Element -->
+                <!-- <div class="bg-element-wrapper">
+                    <img src="/assets/images/full-design-element.png" alt="Background Design Element"
+                        class="bg-element">
+                </div> -->
+            </div>
+        </section>
+
+        <!-- Portfolio Section -->
+        <section class="section portfolio-section">
+            <div class="container">
+                <div class="portfolio-wrapper">
+                    <div class="section-head">
+                        <p class="section-sub-title">Portfolio</p>
+                        <h2 class="section-title">Our Great Work</h2>
+                    </div>
+
+                    <div class="section-body">
+                        <!-- Selection Button -->
+
+                        <ul class="nav nav-tabs justify-content-center gap-2 border border-0 mb-5" id="myTab"
+                            role="tablist">
+                            <li class="nav-item" role="presentation">
+                                <button type="button" class="btn filter-btn active" id="website-optimization-tab"
+                                    data-bs-toggle="tab" data-bs-target="#website-optimization" role="tab"
+                                    aria-controls="website-optimization" aria-selected="true">Website
+                                    Optimization</button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button type="button" class="btn filter-btn" id="website-redesign-tab"
+                                    data-bs-toggle="tab" data-bs-target="#website-redesign" role="tab"
+                                    aria-controls="website-redesign" aria-selected="false">Website Redesign</button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button type="button" class="btn filter-btn" id="seo-tab" data-bs-toggle="tab"
+                                    data-bs-target="#seo" role="tab" aria-controls="seo" aria-selected="false">Search
+                                    Engine Optimization</button>
+                            </li>
+                        </ul>
+
+                        <div class="tab-content" id="myTabContent">
+
+                            <!-- Tab 1 -->
+                            <div class="tab-pane fade show active" id="website-optimization" role="tabpanel"
+                                aria-labelledby="website-optimization-tab">
+                                <div class="swiper mySwiper ">
+                                    <div class="swiper-wrapper" id="swiperWrapper">
+                                        <div class="swiper-slide">
+                                            <!-- Card -->
+                                            <div class="d-flex flex-column w-100">
+                                                <div class="text-center rounded overflow-hidden">
+                                                    <img src="./assets/images/work1.png" class="img-fluid" alt="Work">
+                                                </div>
+                                                <div class="mt-5">
+                                                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing
+                                                        elit. Morbi cursus vitae tortor sapien, lectus scelerisque
+                                                        porttitor.
+                                                        Dolor nulla bibendum </p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="swiper-slide">
+                                            <!-- Card -->
+                                            <div class="d-flex flex-column w-100">
+                                                <div class="text-center rounded overflow-hidden">
+                                                    <img src="./assets/images/work2.png" class="img-fluid" alt="Work">
+                                                </div>
+                                                <div class="mt-5">
+                                                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing
+                                                        elit. Morbi cursus vitae tortor sapien, lectus scelerisque
+                                                        porttitor.
+                                                        Dolor nulla bibendum </p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="swiper-slide">
+                                            <!-- Card -->
+                                            <div class="d-flex flex-column w-100">
+                                                <div class="text-center rounded overflow-hidden">
+                                                    <img src="./assets/images/work3.png" class="img-fluid" alt="Work">
+                                                </div>
+                                                <div class="mt-5">
+                                                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing
+                                                        elit. Morbi cursus vitae tortor sapien, lectus scelerisque
+                                                        porttitor.
+                                                        Dolor nulla bibendum </p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="swiper-slide">
+                                            <!-- Card -->
+                                            <div class="d-flex flex-column w-100">
+                                                <div class="text-center rounded overflow-hidden">
+                                                    <img src="./assets/images/work1.png" class="img-fluid" alt="Work">
+                                                </div>
+                                                <div class="mt-5">
+                                                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing
+                                                        elit. Morbi cursus vitae tortor sapien, lectus scelerisque
+                                                        porttitor.
+                                                        Dolor nulla bibendum </p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="swiper-slide">
+                                            <!-- Card -->
+                                            <div class="d-flex flex-column w-100">
+                                                <div class="text-center rounded overflow-hidden">
+                                                    <img src="./assets/images/work2.png" class="img-fluid" alt="Work">
+                                                </div>
+                                                <div class="mt-5">
+                                                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing
+                                                        elit. Morbi cursus vitae tortor sapien, lectus scelerisque
+                                                        porttitor.
+                                                        Dolor nulla bibendum </p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="swiper-slide">
+                                            <!-- Card -->
+                                            <div class="d-flex flex-column w-100">
+                                                <div class="text-center rounded overflow-hidden">
+                                                    <img src="./assets/images/work3.png" class="img-fluid" alt="Work">
+                                                </div>
+                                                <div class="mt-5">
+                                                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing
+                                                        elit. Morbi cursus vitae tortor sapien, lectus scelerisque
+                                                        porttitor.
+                                                        Dolor nulla bibendum </p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="swiper-button-prev"></div>
+                                    <div class="swiper-button-next"></div>
+                                    <div class="swiper-pagination"></div>
+                                </div>
+                            </div>
+
+                            <!-- Tab 2 -->
+                            <div class="tab-pane fade" id="website-redesign" role="tabpanel"
+                                aria-labelledby="website-redesign-tab">
+                                <div class="swiper mySwiper ">
+                                    <div class="swiper-wrapper" id="swiperWrapper">
+                                        <div class="swiper-slide">
+                                            <!-- Card -->
+                                            <div class="d-flex flex-column w-100">
+                                                <div class="text-center rounded overflow-hidden">
+                                                    <img src="./assets/images/work2.png" class="img-fluid" alt="Work">
+                                                </div>
+                                                <div class="mt-5">
+                                                    <p>ipsum dolor sit amet, consectetur adipiscing
+                                                        elit. Morbi cursus vitae tortor sapien, lectus scelerisque
+                                                        porttitor.
+                                                        Dolor nulla bibendum </p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="swiper-slide">
+                                            <!-- Card -->
+                                            <div class="d-flex flex-column w-100">
+                                                <div class="text-center rounded overflow-hidden">
+                                                    <img src="./assets/images/work3.png" class="img-fluid" alt="Work">
+                                                </div>
+                                                <div class="mt-5">
+                                                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing
+                                                        elit. Morbi cursus vitae tortor sapien, lectus scelerisque
+                                                        porttitor.
+                                                        Dolor nulla bibendum </p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="swiper-slide">
+                                            <!-- Card -->
+                                            <div class="d-flex flex-column w-100">
+                                                <div class="text-center rounded overflow-hidden">
+                                                    <img src="./assets/images/work1.png" class="img-fluid" alt="Work">
+                                                </div>
+                                                <div class="mt-5">
+                                                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing
+                                                        elit. Morbi cursus vitae tortor sapien, lectus scelerisque
+                                                        porttitor.
+                                                        Dolor nulla bibendum </p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="swiper-slide">
+                                            <!-- Card -->
+                                            <div class="d-flex flex-column w-100">
+                                                <div class="text-center rounded overflow-hidden">
+                                                    <img src="./assets/images/work2.png" class="img-fluid" alt="Work">
+                                                </div>
+                                                <div class="mt-5">
+                                                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing
+                                                        elit. Morbi cursus vitae tortor sapien, lectus scelerisque
+                                                        porttitor.
+                                                        Dolor nulla bibendum </p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="swiper-slide">
+                                            <!-- Card -->
+                                            <div class="d-flex flex-column w-100">
+                                                <div class="text-center rounded overflow-hidden">
+                                                    <img src="./assets/images/work3.png" class="img-fluid" alt="Work">
+                                                </div>
+                                                <div class="mt-5">
+                                                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing
+                                                        elit. Morbi cursus vitae tortor sapien, lectus scelerisque
+                                                        porttitor.
+                                                        Dolor nulla bibendum </p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="swiper-button-prev"></div>
+                                    <div class="swiper-button-next"></div>
+                                    <div class="swiper-pagination"></div>
+                                </div>
+                            </div>
+
+                            <!-- Tab 3 -->
+                            <div class="tab-pane fade" id="seo" role="tabpanel" aria-labelledby="seo-tab">
+                                <div class="swiper mySwiper ">
+                                    <div class="swiper-wrapper" id="swiperWrapper">
+
+                                        <div class="swiper-slide">
+                                            <!-- Card -->
+                                            <div class="d-flex flex-column w-100">
+                                                <div class="text-center rounded overflow-hidden">
+                                                    <img src="./assets/images/work3.png" class="img-fluid" alt="Work">
+                                                </div>
+                                                <div class="mt-5">
+                                                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing
+                                                        elit. Morbi cursus vitae tortor sapien, lectus scelerisque
+                                                        porttitor.
+                                                        Dolor nulla bibendum </p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="swiper-slide">
+                                            <!-- Card -->
+                                            <div class="d-flex flex-column w-100">
+                                                <div class="text-center rounded overflow-hidden">
+                                                    <img src="./assets/images/work1.png" class="img-fluid" alt="Work">
+                                                </div>
+                                                <div class="mt-5">
+                                                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing
+                                                        elit. Morbi cursus vitae tortor sapien, lectus scelerisque
+                                                        porttitor.
+                                                        Dolor nulla bibendum </p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="swiper-slide">
+                                            <!-- Card -->
+                                            <div class="d-flex flex-column w-100">
+                                                <div class="text-center rounded overflow-hidden">
+                                                    <img src="/assets/images/work2.png" class="img-fluid" alt="Work">
+                                                </div>
+                                                <div class="mt-5">
+                                                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing
+                                                        elit. Morbi cursus vitae tortor sapien, lectus scelerisque
+                                                        porttitor.
+                                                        Dolor nulla bibendum </p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="swiper-slide">
+                                            <!-- Card -->
+                                            <div class="d-flex flex-column w-100">
+                                                <div class="text-center rounded overflow-hidden">
+                                                    <img src="./assets/images/work3.png" class="img-fluid" alt="Work">
+                                                </div>
+                                                <div class="mt-5">
+                                                    <p>Lorem ipsum dolor sit amet, consectetur adipiscing
+                                                        elit. Morbi cursus vitae tortor sapien, lectus scelerisque
+                                                        porttitor.
+                                                        Dolor nulla bibendum </p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div class="swiper-slide">
+                                            <!-- Card -->
+                                            <div class="d-flex flex-column w-100">
+                                                <div class="text-center rounded overflow-hidden">
+                                                    <img src="./assets/images/work2.png" class="img-fluid" alt="Work">
+                                                </div>
+                                                <div class="mt-5">
+                                                    <p>ipsum dolor sit amet, consectetur adipiscing
+                                                        elit. Morbi cursus vitae tortor sapien, lectus scelerisque
+                                                        porttitor.
+                                                        Dolor nulla bibendum </p>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="swiper-button-prev"></div>
+                                    <div class="swiper-button-next"></div>
+                                    <div class="swiper-pagination"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="position-absolute top-50 translate-middle z-index-n1 d-none d-lg-flex">
+                    <img src="./assets/images/design-element-3.png" alt="Background Design Element" class="img-fluid">
+                </div>
+
+            </div>
+            <div class="half-background">
+                <a class="btn btn-dark" href="#" role="button">See All</a>
+            </div>
+        </section>
+
+        <!-- Ideas into reality -->
+        <section class="reality-section position-relative overflow-hidden">
+            <div class="container">
+                <div class="reality-wrapper">
+                    <div class="section-head">
+                        <h2 class="section-title text-center text-xl-start">Your idea into <span
+                                class="primary-color">reality</span>
+                        </h2>
+                        <p class="section-description text-center text-xl-start">We start every web development project
+                            with a project
+                            manager
+                            from daCode
+                            interviewing you about the goal with the project. This is for us to be able to come up with
+                            a solution for your SaaS business, estimate a timeline, and come up with a budget.</p>
+                    </div>
+
+                    <div class="section-body d-flex flex-column">
+                        <div class="d-flex gap-4 position-relative">
+                            <div
+                                class="circle-fixed bg-white rounded-circle shadow-lg d-flex justify-content-center align-items-center text-center fs-3 fw-bold">
+                                <span class="secondary-color">1</span>
+                            </div>
+                            <div class="reality-right-content">
+                                <h3 class="right-content-title primary-color fw-bold">Your Idea</h3>
+                                <p class="right-content-description">In order for us at daCode to know that we are a
+                                    good fit for your project we always
+                                    start with screening questions in order to make sure that we are a suitable match
+                                    for your company.</p>
+                            </div>
+
+                            <!-- Straight line design element -->
+                            <!-- <div class="straight-line-wrapper">
+                                <div class="line"></div>
+                                <div class="line"></div>
+                                <div class="line"></div>
+                                <div class="line"></div>
+                                <div class="line"></div>
+                                <div class="line"></div>
+                            </div> -->
+                        </div>
+
+                        <div class="d-flex gap-4 position-relative">
+                            <div
+                                class="circle-fixed bg-white rounded-circle shadow-lg d-flex justify-content-center align-items-center text-center fs-3 fw-bold">
+                                <span class="secondary-color">2</span>
+                            </div>
+                            <div class="reality-right-content">
+                                <h3 class="right-content-title primary-color fw-bold">Strategy meeting</h3>
+                                <p class="right-content-description">This meeting will be a meeting where we together go
+                                    over our proposed strategy on how
+                                    we can reach your website goals. Here we will establish a project update system
+                                    where you will be able to follow the whole process from start to finish.</p>
+                            </div>
+
+                            <!-- Straight line design element -->
+                            <!-- <div class="straight-line-wrapper">
+                                <div class="line"></div>
+                                <div class="line"></div>
+                                <div class="line"></div>
+                                <div class="line"></div>
+                                <div class="line"></div>
+                                <div class="line"></div>
+                            </div> -->
+                        </div>
+
+                        <div class="d-flex gap-4 position-relative">
+                            <div
+                                class="circle-fixed bg-white rounded-circle shadow-lg d-flex justify-content-center align-items-center text-center fs-3 fw-bold">
+                                <span class="secondary-color">3</span>
+                            </div>
+                            <div class="reality-right-content">
+                                <h3 class="right-content-title primary-color fw-bold">Agile and Scrum framework</h3>
+                                <p class="right-content-description">In this step we will have a team meeting with the
+                                    project manager and the lead
+                                    developer and designer. Then we will be working using and agile and scrum framework
+                                    in order to make sure to deliver your project on time and within budget.</p>
+                            </div>
+
+                            <!-- Straight line design element -->
+                            <!-- <div class="straight-line-wrapper">
+                                <div class="line"></div>
+                                <div class="line"></div>
+                                <div class="line"></div>
+                                <div class="line"></div>
+                                <div class="line"></div>
+                                <div class="line"></div>
+                            </div> -->
+                        </div>
+
+                        <div class="d-flex gap-4 position-relative">
+                            <div
+                                class="circle-fixed bg-white rounded-circle shadow-lg d-flex justify-content-center align-items-center text-center fs-3 fw-bold">
+                                <span class="secondary-color">4</span>
+                            </div>
+                            <div class="reality-right-content">
+                                <h3 class="right-content-title primary-color fw-bold">Your website goes live</h3>
+                                <p class="right-content-description">The final checks of the website will happen, we
+                                    will make
+                                    sure that all tracking
+                                    pixels, links and user interface is compatible with all different devices. We will
+                                    also perform a few different tests to make sure that the website is optimised for
+                                    user experience.</p>
+                            </div>
+
+                            <!-- Straight line design element -->
+                            <!-- <div class="straight-line-wrapper">
+                                <div class="line"></div>
+                                <div class="line"></div>
+                                <div class="line"></div>
+                                <div class="line"></div>
+                                <div class="line"></div>
+                                <div class="line"></div>
+                            </div> -->
+                        </div>
+
+
+                    </div>
+                </div>
+
+                <!-- Background image -->
+                <div class="position-absolute bottom-0 end-0 z-index-n1 reality-bg-image-wrapper">
+                    <img src="./assets/images/our-strategy.png" alt="Background Design Element" class="img-fluid">
+                </div>
+            </div>
+        </section>
+
+        <!-- Banner -->
+        <section class="section banner-section">
+            <div class="container">
+                <div class="wrapper">
+                    <div class="section-head">
+                        <h2 class="section-title">Interested to work with us ?</h2>
+                        <p class="section-description">Send a line here get and update daily</p>
+                    </div>
+
+                    <div class="section-body text-center">
+                        <a class="btn btn-dark" href="#" role="button">DaCode@example.com</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="section testimonials-section">
+            <div class="container position-relative">
+                <div class="testimonials-wrapper">
+                    <div class="section-head">
+                        <p class="section-sub-title">Testiomonials</p>
+                        <h2 class="section-title">Our Happy Clients</h2>
+                    </div>
+                    <div class="section-body">
+                        <div class="swiper testimonials-swiper">
+                            <div class="swiper-wrapper">
+
+                                <div class="swiper-slide">
+                                    <div class="testimonial-card">
+
+                                        <div class="testimonial-top-slider">
+
+                                            <div
+                                                class="rating d-flex flex-column justify-content-center align-items-center mb-5">
+                                                <span class="ms-2 fs-3 fw-bold">5.0</span>
+                                                <div class="d-inline-flex">
+                                                    <i class="fas fa-star"></i>
+                                                    <i class="fas fa-star"></i>
+                                                    <i class="fas fa-star"></i>
+                                                    <i class="fas fa-star"></i>
+                                                    <i class="fas fa-star"></i>
+                                                </div>
+                                            </div>
+                                            <p class="fs-6 fw-semibold">
+                                                "We tried several agencies before we found doCode. Has been a pleasure
+                                                to
+                                                work with and will soon start the next project with our second brand."
+                                            </p>
+
+                                        </div>
+
+                                    </div>
+                                </div>
+
+                                <div class="swiper-slide">
+                                    <div class="testimonial-card">
+
+                                        <div class="testimonial-top-slider">
+
+                                            <div
+                                                class="rating d-flex flex-column justify-content-center align-items-center mb-5">
+                                                <span class="ms-2 fs-3 fw-bold">3.5</span>
+                                                <div class="d-inline-flex">
+                                                    <i class="fas fa-star"></i>
+                                                    <i class="fas fa-star"></i>
+                                                    <i class="fas fa-star"></i>
+                                                    <i class="fas fa-star"></i>
+                                                    <!-- <i class="fas fa-star"></i> -->
+                                                </div>
+                                            </div>
+                                            <p class="fs-6 fw-semibold">
+                                                "We tried several agencies before we found doCode. Has been a pleasure
+                                                to
+                                                work with and will soon start the next project with our second brand."
+                                            </p>
+
+                                        </div>
+
+                                    </div>
+                                </div>
+
+                                <div class="swiper-slide">
+                                    <div class="testimonial-card">
+
+                                        <div class="testimonial-top-slider">
+
+                                            <div
+                                                class="rating d-flex flex-column justify-content-center align-items-center mb-5">
+                                                <span class="ms-2 fs-3 fw-bold">5.0</span>
+                                                <div class="d-inline-flex">
+                                                    <i class="fas fa-star"></i>
+                                                    <i class="fas fa-star"></i>
+                                                    <i class="fas fa-star"></i>
+                                                    <i class="fas fa-star"></i>
+                                                    <i class="fas fa-star"></i>
+                                                </div>
+                                            </div>
+                                            <p class="fs-6 fw-semibold">
+                                                "We tried several agencies before we found doCode. Has been a pleasure
+                                                to
+                                                work with and will soon start the next project with our second brand."
+                                            </p>
+
+                                        </div>
+
+                                    </div>
+                                </div>
+
+                                <div class="swiper-slide">
+                                    <div class="testimonial-card">
+
+                                        <div class="testimonial-top-slider">
+
+                                            <div
+                                                class="rating d-flex flex-column justify-content-center align-items-center mb-5">
+                                                <span class="ms-2 fs-3 fw-bold">4.0</span>
+                                                <div class="d-inline-flex">
+                                                    <i class="fas fa-star"></i>
+                                                    <i class="fas fa-star"></i>
+                                                    <i class="fas fa-star"></i>
+                                                    <i class="fas fa-star"></i>
+                                                    <!-- <i class="fas fa-star"></i> -->
+                                                </div>
+                                            </div>
+                                            <p class="fs-6 fw-semibold">
+                                                "We tried several agencies before we found doCode. Has been a pleasure
+                                                to
+                                                work with and will soon start the next project with our second brand."
+                                            </p>
+
+                                        </div>
+
+                                    </div>
+                                </div>
+
+                                <div class="swiper-slide">
+                                    <div class="testimonial-card">
+
+                                        <div class="testimonial-top-slider">
+
+                                            <div
+                                                class="rating d-flex flex-column justify-content-center align-items-center mb-5">
+                                                <span class="ms-2 fs-3 fw-bold">4.9</span>
+                                                <div class="d-inline-flex">
+                                                    <i class="fas fa-star"></i>
+                                                    <i class="fas fa-star"></i>
+                                                    <i class="fas fa-star"></i>
+                                                    <i class="fas fa-star"></i>
+                                                    <i class="fas fa-star"></i>
+                                                </div>
+                                            </div>
+                                            <p class="fs-6 fw-semibold">
+                                                "We tried several agencies before we found doCode. Has been a pleasure
+                                                to
+                                                work with and will soon start the next project with our second brand."
+                                            </p>
+
+                                        </div>
+
+                                    </div>
+                                </div>
+
+
+                            </div>
+
+                            <!-- <div class="swiper-pagination"></div> -->
+                            <div class="swiper-button-next"></div>
+                            <div class="swiper-button-prev"></div>
+                        </div>
+                        <div class="swiper testimonials-swiper-2">
+                            <div class="swiper-wrapper">
+                                <div class="swiper-slide">
+                                    <div class="d-flex flex-column justify-content-center align-items-center">
+                                        <div class="avatar-wrapper">
+                                            <img src="./assets/images/testimonial-user-1.png" alt="Paulus Haverinen"
+                                                class="img-fluid">
+                                        </div>
+                                        <div class="text-center">
+                                            <h3 class="fs-6 fw-normal">Paulus Haverinen</h3>
+                                            <p class="primary-color">Owner, Ikirakenne Ltd
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="swiper-slide">
+                                    <div class="d-flex flex-column justify-content-center align-items-center">
+                                        <div class="avatar-wrapper">
+                                            <img src="./assets/images/testimonial-user-2.png" alt="Paulus Haverinen"
+                                                class="img-fluid">
+                                        </div>
+                                        <div class="text-center">
+                                            <h3 class="fs-6 fw-normal">Paulus Haverinen</h3>
+                                            <p class="primary-color">Owner, Ikirakenne Ltd
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="swiper-slide">
+                                    <div class="d-flex flex-column justify-content-center align-items-center">
+                                        <div class="avatar-wrapper">
+                                            <img src="./assets/images/testimonial-user-3.png" alt="Paulus Haverinen"
+                                                class="img-fluid">
+                                        </div>
+                                        <div class="text-center">
+                                            <h3 class="fs-6 fw-normal">Paulus Haverinen</h3>
+                                            <p class="primary-color">Owner, Ikirakenne Ltd
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="swiper-slide">
+                                    <div class="d-flex flex-column justify-content-center align-items-center">
+                                        <div class="avatar-wrapper">
+                                            <img src="./assets/images/testimonial-user-1.png" alt="Paulus Haverinen"
+                                                class="img-fluid">
+                                        </div>
+                                        <div class="text-center">
+                                            <h3 class="fs-6 fw-normal">Paulus Haverinen</h3>
+                                            <p class="primary-color">Owner, Ikirakenne Ltd
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="swiper-slide">
+                                    <div class="d-flex flex-column justify-content-center align-items-center">
+                                        <div class="avatar-wrapper">
+                                            <img src="./assets/images/testimonial-user-2.png" alt="Paulus Haverinen"
+                                                class="img-fluid">
+                                        </div>
+                                        <div class="text-center">
+                                            <h3 class="fs-6 fw-normal">Paulus Haverinen</h3>
+                                            <p class="primary-color">Owner, Ikirakenne Ltd
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                    <div class="position-absolute top-50 start-0 translate-middle z-index-n1 d-none d-lg-flex h-50">
+                        <img src="./assets/images/full-design-element.png" alt="Background Design Element"
+                            class="img-fluid">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <!-- FAQ Section -->
+        <section class="faq-section position-relative bg-light">
+            <div class="container">
+                <div class="faq-wrapper">
+                    <div class="section-head">
+                        <p class="section-sub-title text-center">Have Questions?</p>
+                        <h2 class="section-title text-center">Frequently Asked Questions</h2>
+                        <p class="section-description text-center">
+                            Find answers to common questions about our services, process, and what to expect when
+                            working with us.
+                        </p>
+                    </div>
+
+                    <div class="section-body mt-5">
+                        <div class="row justify-content-center">
+                            <div class="col-lg-8">
+                                <div class="accordion custom-accordion" id="faqAccordion">
+                                    <!-- FAQ Item 1 -->
+                                    <div class="accordion-item mb-3 border-0 shadow-sm">
+                                        <h2 class="accordion-header" id="headingOne">
+                                            <button class="accordion-button fw-bold" type="button"
+                                                data-bs-toggle="collapse" data-bs-target="#collapseOne"
+                                                aria-expanded="true" aria-controls="collapseOne">
+                                                What services does DaCode offer for SaaS businesses?
+                                            </button>
+                                        </h2>
+                                        <div id="collapseOne" class="accordion-collapse collapse show"
+                                            aria-labelledby="headingOne" data-bs-parent="#faqAccordion">
+                                            <div class="accordion-body">
+                                                DaCode specializes in providing comprehensive web solutions for SaaS
+                                                businesses, including WordPress site development, plugin creation,
+                                                website redesign, SEO optimization, and cross-platform mobile app
+                                                development. We focus on creating websites that effectively convert
+                                                visitors into users while maintaining responsive design and optimal
+                                                performance.
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- FAQ Item 2 -->
+                                    <div class="accordion-item mb-3 border-0 shadow-sm">
+                                        <h2 class="accordion-header" id="headingTwo">
+                                            <button class="accordion-button fw-bold collapsed" type="button"
+                                                data-bs-toggle="collapse" data-bs-target="#collapseTwo"
+                                                aria-expanded="false" aria-controls="collapseTwo">
+                                                How long does a typical web development project take?
+                                            </button>
+                                        </h2>
+                                        <div id="collapseTwo" class="accordion-collapse collapse"
+                                            aria-labelledby="headingTwo" data-bs-parent="#faqAccordion">
+                                            <div class="accordion-body">
+                                                The timeline for a web development project varies depending on the
+                                                complexity and scope. Typically, a standard website takes 4-8 weeks from
+                                                initial consultation to launch, while more complex projects with custom
+                                                features can take 2-4 months. We use Agile and Scrum methodologies to
+                                                ensure efficient project management and timely delivery.
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- FAQ Item 3 -->
+                                    <div class="accordion-item mb-3 border-0 shadow-sm">
+                                        <h2 class="accordion-header" id="headingThree">
+                                            <button class="accordion-button fw-bold collapsed" type="button"
+                                                data-bs-toggle="collapse" data-bs-target="#collapseThree"
+                                                aria-expanded="false" aria-controls="collapseThree">
+                                                What makes DaCode different from other web agencies?
+                                            </button>
+                                        </h2>
+                                        <div id="collapseThree" class="accordion-collapse collapse"
+                                            aria-labelledby="headingThree" data-bs-parent="#faqAccordion">
+                                            <div class="accordion-body">
+                                                DaCode exclusively focuses on SaaS businesses, giving us specialized
+                                                expertise in this niche. Our team has experience working with Nordic,
+                                                European, and American tech unicorns. We use a data-driven approach to
+                                                measure user response, ensuring our designs are not just aesthetically
+                                                pleasing but also highly effective at converting visitors into users.
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- FAQ Item 4 -->
+                                    <div class="accordion-item mb-3 border-0 shadow-sm">
+                                        <h2 class="accordion-header" id="headingFour">
+                                            <button class="accordion-button fw-bold collapsed" type="button"
+                                                data-bs-toggle="collapse" data-bs-target="#collapseFour"
+                                                aria-expanded="false" aria-controls="collapseFour">
+                                                Do you provide ongoing support after the website is launched?
+                                            </button>
+                                        </h2>
+                                        <div id="collapseFour" class="accordion-collapse collapse"
+                                            aria-labelledby="headingFour" data-bs-parent="#faqAccordion">
+                                            <div class="accordion-body">
+                                                Yes, we offer comprehensive post-launch support and maintenance
+                                                packages. This includes regular updates, security monitoring,
+                                                performance optimization, content updates, and technical support. We
+                                                believe in building long-term relationships with our clients and
+                                                ensuring their websites continue to perform optimally long after launch.
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- FAQ Item 5 -->
+                                    <div class="accordion-item mb-3 border-0 shadow-sm">
+                                        <h2 class="accordion-header" id="headingFive">
+                                            <button class="accordion-button fw-bold collapsed" type="button"
+                                                data-bs-toggle="collapse" data-bs-target="#collapseFive"
+                                                aria-expanded="false" aria-controls="collapseFive">
+                                                How do you ensure websites are optimized for search engines?
+                                            </button>
+                                        </h2>
+                                        <div id="collapseFive" class="accordion-collapse collapse"
+                                            aria-labelledby="headingFive" data-bs-parent="#faqAccordion">
+                                            <div class="accordion-body">
+                                                Our SEO approach is comprehensive and begins from the development stage.
+                                                We ensure proper indexing, implement technical SEO best practices,
+                                                optimize site speed and mobile responsiveness, conduct keyword research,
+                                                and create SEO-friendly content structures. We also provide ongoing SEO
+                                                services to help improve rankings and drive organic traffic to your
+                                                site.
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <!-- FAQ Item 6 -->
+                                    <div class="accordion-item border-0 shadow-sm">
+                                        <h2 class="accordion-header" id="headingSix">
+                                            <button class="accordion-button fw-bold collapsed" type="button"
+                                                data-bs-toggle="collapse" data-bs-target="#collapseSix"
+                                                aria-expanded="false" aria-controls="collapseSix">
+                                                What is your pricing structure for web development projects?
+                                            </button>
+                                        </h2>
+                                        <div id="collapseSix" class="accordion-collapse collapse"
+                                            aria-labelledby="headingSix" data-bs-parent="#faqAccordion">
+                                            <div class="accordion-body">
+                                                Our pricing is project-based and depends on the scope, complexity, and
+                                                specific requirements of your project. We offer transparent pricing with
+                                                no hidden costs. After our initial consultation and understanding of
+                                                your needs, we provide a detailed proposal outlining the project scope,
+                                                timeline, and cost. We also offer flexible payment plans to accommodate
+                                                different budget requirements.
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Blog Section -->
+        <section class="blog-section position-relative section">
+            <div class="blog-wrapper">
+                <div class="blog-content">
+                    <div class="section-head">
+                        <p class="section-sub-title text-center text-lg-start">News & Articles</p>
+                        <h2 class="section-title text-center text-lg-start">DaCode Blog</h2>
+                        <p class="section-description text-center text-lg-start">
+                            On daCode blog we will review the latest in web development for the SaaS-, tech- and crypto
+                            industry.
+                        </p>
+                        <div class="collapse" id="collapseInfo">
+                            <p class="section-description text-center text-lg-start">Lorem ipsum dolor sit amet
+                                consectetur adipisicing elit.
+                                Ipsa pariatur, omnis a
+                                obcaecati dolorem.</p>
+                        </div>
+                        <div class="d-flex justify-content-center justify-content-lg-start">
+                            <a href="#collapseInfo" class="btn btn-outline-1 px-4 px-lg-5" data-bs-toggle="collapse"
+                                aria-expanded="false" aria-controls="collapseInfo">See All</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="section-body">
+                    <div class="swiper blog-swiper">
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide">
+                                <div class="card shadow-lg h-100">
+                                    <div class="card-body d-flex flex-column">
+                                        <h3 class="fw-bold fs-4 fs-lg-3 mb-3">Why Your SaaS Business should use
+                                            WordPress</h3>
+                                        <p class="text-muted flex-grow-1 mb-3">
+                                            A content management system like WordPress can help you build a highly
+                                            engaging website for your SaaS business, with little to no effort
+                                        </p>
+                                        <a href="#" class="card-link secondary-color mt-auto">
+                                            Read More <i class="fa-solid fa-arrow-right-long ms-1"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="swiper-slide">
+                                <div class="card shadow-lg h-100">
+                                    <div class="card-body d-flex flex-column">
+                                        <h3 class="fw-bold fs-4 fs-lg-3 mb-3">Building Scalable Web Applications
+                                        </h3>
+                                        <p class="text-muted flex-grow-1 mb-3">
+                                            Learn the best practices for creating web applications that can handle
+                                            growth and provide excellent user experience at scale
+                                        </p>
+                                        <a href="#" class="card-link secondary-color mt-auto">
+                                            Read More <i class="fa-solid fa-arrow-right-long ms-1"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="swiper-slide">
+                                <div class="card shadow-lg h-100">
+                                    <div class="card-body d-flex flex-column">
+                                        <h3 class="fw-bold fs-4 fs-lg-3 mb-3">Modern Frontend Development Trends
+                                        </h3>
+                                        <p class="text-muted flex-grow-1 mb-3">
+                                            Discover the latest trends in frontend development and how they can
+                                            improve your development workflow and user experience
+                                        </p>
+                                        <a href="#" class="card-link secondary-color mt-auto">
+                                            Read More <i class="fa-solid fa-arrow-right-long ms-1"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="swiper-slide">
+                                <div class="card shadow-lg h-100">
+                                    <div class="card-body d-flex flex-column">
+                                        <h3 class="fw-bold fs-4 fs-lg-3 mb-3">API Design Best Practices</h3>
+                                        <p class="text-muted flex-grow-1 mb-3">
+                                            Creating robust and scalable APIs is crucial for modern applications.
+                                            Learn the essential principles and patterns
+                                        </p>
+                                        <a href="#" class="card-link secondary-color mt-auto">
+                                            Read More <i class="fa-solid fa-arrow-right-long ms-1"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="swiper-slide">
+                                <div class="card shadow-lg h-100">
+                                    <div class="card-body d-flex flex-column">
+                                        <h3 class="fw-bold fs-4 fs-lg-3 mb-3">Security in Web Development</h3>
+                                        <p class="text-muted flex-grow-1 mb-3">
+                                            Protect your applications and users with these essential security
+                                            practices every developer should know and implement
+                                        </p>
+                                        <a href="#" class="card-link secondary-color mt-auto">
+                                            Read More <i class="fa-solid fa-arrow-right-long ms-1"></i>
+                                        </a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Navigation buttons (hidden on mobile) -->
+                        <div class="swiper-button-next d-none d-md-flex"></div>
+                        <div class="swiper-button-prev d-none d-md-flex"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+    </main>
+
+
+
+    <!-- Footer -->
+    <footer class="section footer-section">
+        <div class="container">
+            <div class="py-4">
+                <div class="row gy-4">
+                    <!-- Company Detail -->
+                    <div class="col-12 col-md-4">
+                        <a class="d-inline-flex mb-4" href="#">
+                            <img src="./assets/images/dacode-logo.png" alt="DaCode Logo"
+                                class="img-fluid object-fit-cover">
+                        </a>
+
+                        <p class="footer-description">
+                            Far far away, behind the word mountains, far from the countries Vokalia and Consonantia
+                        </p>
+                    </div>
+
+                    <!-- Company Links -->
+                    <div class="col-12 col-md-8">
+                        <div class="row row-cols-2 row-cols-md-4 gy-4">
+                            <div class="col-6 col-md-3">
+                                <h3 class="fs-5 fs-sm-4 fw-semibold mb-3">
+                                    Work
+                                </h3>
+                                <ul class="list-unstyled">
+                                    <li class="mb-2">
+                                        <a href="#" class="text-muted text-decoration-none">Blog</a>
+                                    </li>
+                                    <li class="mb-2">
+                                        <a href="#" class="text-muted text-decoration-none">How We Work</a>
+                                    </li>
+                                    <li class="mb-2">
+                                        <a href="#" class="text-muted text-decoration-none">Testimonials</a>
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div class="col-6 col-md-3">
+                                <h3 class="fs-5 fs-sm-4 fw-semibold mb-3">Services</h3>
+                                <ul class="list-unstyled">
+                                    <li class="mb-2">
+                                        <a href="#" class="text-muted text-decoration-none">Marketing Strategy</a>
+                                    </li>
+                                    <li class="mb-2">
+                                        <a href="#" class="text-muted text-decoration-none">Website Optimization</a>
+                                    </li>
+                                    <li class="mb-2">
+                                        <a href="#" class="text-muted text-decoration-none">Email Marketing</a>
+                                    </li>
+                                </ul>
+                            </div>
+
+
+                            <div class="col-6 col-md-3">
+                                <h3 class="fs-5 fs-sm-4 fw-semibold mb-3">Business Solution</h3>
+                                <ul class="list-unstyled">
+                                    <li class="mb-2">
+                                        <a href="#" class="text-muted text-decoration-none">Partnership</a>
+                                    </li>
+                                    <li class="mb-2">
+                                        <a href="#" class="text-muted text-decoration-none">About Project</a>
+                                    </li>
+                                    <li class="mb-2">
+                                        <a href="#" class="text-muted text-decoration-none">Corporate</a>
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <div class="col-6 col-md-3">
+                                <div class="dropdown">
+                                    <h3 class="fs-5 fs-sm-4 fw-semibold dropdown-toggle mb-3" role="button"
+                                        data-bs-toggle="dropdown" aria-expanded="false">
+                                        Language
+                                    </h3>
+                                    <ul class="dropdown-menu">
+                                        <li class=" cursor-pointer"><a class="dropdown-item">English</a></li>
+                                        <li class=" cursor-pointer"><a class="dropdown-item">Hindi</a></li>
+                                        <li class=" cursor-pointer"><a class="dropdown-item">Gujarati</a></li>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+
+                <hr>
+
+                <div class="row gy-4">
+                    <div class="col-12 d-flex justify-content-between">
+                        <p class="footer-description">
+                            © DaCode. 2020
+                        </p>
+                        <ul class="d-flex gap-2 list-unstyled">
+                            <li><a class="fw-bold text-black text-decoration-none p-2" href="#">FB</a></li>
+                            <li><a class="fw-bold text-black text-decoration-none p-2" href="#">TW</a></li>
+                            <li><a class="fw-bold text-black text-decoration-none p-2" href="#">IG</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Container -->
+    <div class="toast-container">
+        <div id="emailToast" class="toast toast-success" role="alert" aria-live="assertive" aria-atomic="true">
+            <div class="toast-header">
+                <strong class="me-auto">Success</strong>
+                <button type="button" class="btn-close" data-bs-dismiss="toast" aria-label="Close"></button>
+            </div>
+            <div class="toast-body">
+                Your email has been submitted successfully! We'll get back to you soon.
+            </div>
+        </div>
+    </div>
+
+
+    <!-- Local JS -->
+    <script src="./js/script.js"></script>
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <!-- Swiper JS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/8.4.7/swiper-bundle.min.js"></script>
+</body>
+
+</html>

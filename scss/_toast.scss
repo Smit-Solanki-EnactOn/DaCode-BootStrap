@@ -1,0 +1,46 @@
+// Toast Component Styles
+
+.toast-container {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 1055;
+}
+
+.toast {
+  background-color: $white-color;
+  border-radius: 0.5rem;
+  box-shadow: $shadow-lg;
+  border: 1px solid rgba($black-color, 0.1);
+
+  .toast-header {
+    background-color: $primary-color;
+    color: $white-color;
+    border-bottom: 1px solid rgba($black-color, 0.1);
+    border-radius: 0.5rem 0.5rem 0 0;
+
+    .btn-close {
+      filter: brightness(0) invert(1);
+
+      &:focus {
+        box-shadow: 0 0 0 0.25rem rgba($white-color, 0.25);
+      }
+    }
+  }
+
+  .toast-body {
+    color: $black-color;
+    padding: 1rem;
+  }
+
+  &.show {
+    display: block;
+  }
+}
+
+// Success Toast
+.toast-success {
+  .toast-header {
+    background-color: $primary-color;
+  }
+}
